@@ -1,0 +1,24 @@
+{
+ "cascade": {
+  "sessions_in_selected_shards": 5715,
+  "step1_missing_or_incomplete_prefix": 134,
+  "after_step1_complete_prefix": 5581,
+  "step2_missing_label": 674,
+  "step3_unknown_repository": 0,
+  "step4_R1_sample_or_R1_repositories": 0,
+  "step5_fewer_than_10_entries": 0,
+  "eligible_sessions": 4907,
+  "eligible_repositories": 202
+ },
+ "whole_table": {
+  "rows": 635886,
+  "missing_model": 160807
+ },
+ "shards": [
+  "part_00037_of_00505.parquet",
+  "part_00047_of_00505.parquet",
+  "part_00156_of_00505.parquet",
+  "part_00175_of_00505.parquet",
+  "part_00451_of_00505.parquet"
+ ]
+}

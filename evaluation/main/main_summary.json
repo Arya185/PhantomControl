@@ -1,0 +1,83 @@
+{
+ "protocol_sha256": "846c4a1fa68f437943c970b6c89d94f29c4419fe5d32b4a3ef372c2d20de601d",
+ "eligible_sessions": 22540,
+ "eligible_repos": 1778,
+ "n_classes": 14,
+ "classes": [
+  "claude-opus-4.5",
+  "claude-opus-4.6",
+  "claude-opus-4.7",
+  "claude-opus-4.8",
+  "claude-opus-5",
+  "claude-sonnet-4.5",
+  "claude-sonnet-4.6",
+  "claude-sonnet-5",
+  "gpt-5.2-codex",
+  "gpt-5.3-codex",
+  "gpt-5.4",
+  "gpt-5.5",
+  "gpt-5.6-sol",
+  "gpt-5.6-terra"
+ ],
+ "dropped_classes": 21,
+ "dropped_sessions": 316,
+ "T1": {
+  "train_sessions": 15555,
+  "test_sessions": 6667,
+  "test_classes": [
+   "claude-opus-4.6",
+   "claude-opus-4.7",
+   "claude-opus-4.8",
+   "claude-opus-5",
+   "claude-sonnet-4.6",
+   "claude-sonnet-5",
+   "gpt-5.3-codex",
+   "gpt-5.4",
+   "gpt-5.5",
+   "gpt-5.6-sol",
+   "gpt-5.6-terra"
+  ],
+  "train_repos": 1373,
+  "test_repos": 704
+ },
+ "T2": {
+  "train_sessions": 6899,
+  "test_sessions": 6667,
+  "test_classes": [
+   "claude-opus-4.6",
+   "claude-opus-4.7",
+   "claude-opus-4.8",
+   "claude-opus-5",
+   "claude-sonnet-4.6",
+   "claude-sonnet-5",
+   "gpt-5.3-codex",
+   "gpt-5.4",
+   "gpt-5.5",
+   "gpt-5.6-sol",
+   "gpt-5.6-terra"
+  ],
+  "train_repos": 1055,
+  "test_repos": 704
+ },
+ "concentration_analysed": {
+  "repos": 1759,
+  "top1_share": 0.08689586895868959,
+  "top5_share": 0.2101971019710197,
+  "eff_number_repos": 64.66639358795827,
+  "repos_over_10pct": 0
+ },
+ "effective_sample_size_F4_B_correctness": {
+  "n": 22222,
+  "n_groups": 1759,
+  "icc_raw": 0.32444920624994184,
+  "design_effect": 4.774419617676271,
+  "n_effective": 4654.387711906968
+ },
+ "pilot_repo_overlap": {
+  "repos_in_main": 1759,
+  "repos_also_in_pilot": 1,
+  "sessions_in_overlap_repos": 1931
+ },
+ "analysed_sessions": 22222,
+ "runtime_s": 2282
+}

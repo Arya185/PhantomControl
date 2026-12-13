@@ -1,0 +1,13 @@
+{
+ "repos": 1759,
+ "median_sessions_per_repo": 2.0,
+ "mean": 12.633314383172257,
+ "max": 1931,
+ "share_sessions_in_repos_ge20": 0.7391323913239133,
+ "repos_ge20": 176,
+ "purity_session_weighted": 0.6165511655116551,
+ "purity_repo_balanced": 0.8511822065631126,
+ "single_label_repo_share": 0.6202387720295622,
+ "single_label_repo_share_ge5": 0.2218370883882149,
+ "repos_with_one_session": 634
+}

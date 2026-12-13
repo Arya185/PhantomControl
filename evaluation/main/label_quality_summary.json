@@ -1,0 +1,21 @@
+{
+ "scaffold_prefix_values_recorded": [
+  {
+   "prefix_value": "sweagent-capi",
+   "sessions": 17057,
+   "repos": 1484
+  }
+ ],
+ "eligible_without_recorded_scaffold": 5483,
+ "eligible": 22540,
+ "recorded_label_strings_distinct": 44,
+ "bare_string_share_eligible": 0.2433,
+ "full_table_missing_rate": 0.25288652368506304,
+ "full_table_rows": 635886,
+ "full_table_repo_concentration": {
+  "repo_top1_share": 0.03906989617635866,
+  "repo_top5_share": 0.06542367657095768,
+  "repo_eff_number": 450.8020091705622,
+  "n_repos": 40252
+ }
+}

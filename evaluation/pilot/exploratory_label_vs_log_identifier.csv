@@ -1,0 +1,6 @@
+recorded_label,sessions,share_modal_equals_label,share_no_model_field,share_more_than_one_distinct_in_log,top_modal_values
+claude-opus-4.6,268,0.4142,0.0,0.1866,claude-opus-4.6:111; unknown:62; claude-haiku-4.5:41; claude-opus-4-6:39
+claude-sonnet-4.5,506,0.4625,0.0,0.0217,claude sonnet 4.5:262; claude-sonnet-4.5:234; claude-haiku-4.5:7; unknown:2
+claude-sonnet-4.6,1689,0.5796,0.003,0.0231,claude-sonnet-4.6:979; unknown:520; claude-sonnet-4-6:101; claude-sonnet-4-5-20250929:47
+gpt-5.3-codex,965,0.1212,0.001,0.0021,unknown:845; gpt-5.3-codex:117; claude-haiku-4.5:2; (none in first 30 entries):1
+gpt-5.4,339,0.0,0.0,0.0059,unknown:232; gpt-5.4-2026-03-05:106; claude-haiku-4.5:1

@@ -1,0 +1,39 @@
+{
+ "cascade": {
+  "sessions_in_selected_shards": 30357,
+  "step1_incomplete_prefix": 723,
+  "after_step1": 29634,
+  "step2_missing_label": 6959,
+  "step3_unknown_repository": 0,
+  "step4_R1": 135,
+  "step5_fewer_than_10_entries": 0,
+  "eligible_sessions": 22540,
+  "eligible_repositories": 1778
+ },
+ "shards": [
+  "part_00025_of_00505.parquet",
+  "part_00031_of_00505.parquet",
+  "part_00040_of_00505.parquet",
+  "part_00083_of_00505.parquet",
+  "part_00106_of_00505.parquet",
+  "part_00130_of_00505.parquet",
+  "part_00228_of_00505.parquet",
+  "part_00241_of_00505.parquet",
+  "part_00247_of_00505.parquet",
+  "part_00258_of_00505.parquet",
+  "part_00261_of_00505.parquet",
+  "part_00274_of_00505.parquet",
+  "part_00286_of_00505.parquet",
+  "part_00313_of_00505.parquet",
+  "part_00319_of_00505.parquet",
+  "part_00325_of_00505.parquet",
+  "part_00346_of_00505.parquet",
+  "part_00375_of_00505.parquet",
+  "part_00388_of_00505.parquet",
+  "part_00410_of_00505.parquet",
+  "part_00439_of_00505.parquet",
+  "part_00441_of_00505.parquet",
+  "part_00462_of_00505.parquet",
+  "part_00473_of_00505.parquet"
+ ]
+}

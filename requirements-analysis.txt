@@ -1,0 +1,6 @@
+# Versions used by the AgentLogs analysis scripts (evaluation/*/scripts/). Recorded from the analysis environment; Python 3.12.2.
+# Use a separate environment from requirements.txt (the library pin is numpy 2.2.6).
+pandas==3.1.2
+pyarrow==26.0.1
+scikit-learn==1.10.0
+numpy==2.5.5

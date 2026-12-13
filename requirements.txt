@@ -1,0 +1,6 @@
+# Python 3.12. Exact pins for reproducibility (verified with the test suite in Phase 2A).
+numpy==2.2.6
+
+# Test-only: independent cross-check of rank correlations (library code does not import scipy).
+scipy==1.17.1
+pytest==9.2.0

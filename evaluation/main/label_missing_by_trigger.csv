@@ -1,0 +1,16 @@
+trigger,sessions,missing_rate
+pull_request_comment,142181,0.3179
+issues_agent_assignment,96047,0.1785
+pull_request_review,62792,0.3243
+api_call_received,47906,0.0208
+pull_request_comment_non_copilot_pull_request,45346,0.0304
+review-request,35727,1.0
+repo_agents,32694,0.0
+agents_panel,27566,0.3031
+pull_request_review_non_copilot_pull_request,18859,0.0721
+issue_assignment,18254,1.0
+agent_task_post_session_steering,17949,0.0
+fix_failed_workflow,12033,0.0
+copilot-chat-spec-task,11924,0.0582
+code_review_fix_with_copilot,9829,0.0
+agents_page,9078,0.4629

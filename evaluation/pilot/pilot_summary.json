@@ -1,0 +1,31 @@
+{
+ "protocol_sha256": "c1e5fa1a2c6b52c5e16b97dd6a2795f59c48b0983fc2d6ddabaa94b261c1bf1a",
+ "eligible_sessions": 4907,
+ "eligible_repos": 202,
+ "n_classes": 5,
+ "classes": [
+  "claude-opus-4.6",
+  "claude-sonnet-4.5",
+  "claude-sonnet-4.6",
+  "gpt-5.3-codex",
+  "gpt-5.4"
+ ],
+ "dropped_classes": 21,
+ "dropped_sessions": 1140,
+ "analysed_sessions": 3767,
+ "analysed_repos": 196,
+ "recorded_scaffold_prefixes": [
+  {
+   "prefix_value": "sweagent-capi",
+   "sessions": 4152,
+   "repos": 171
+  }
+ ],
+ "scaffold_analysis_feasible": false,
+ "sessions_without_recorded_scaffold": 755,
+ "repo_label_purity_weighted": 0.6949827448898328,
+ "repos_single_label_share": 0.6122448979591837,
+ "top5_repo_session_share": 0.5614547385187152,
+ "max_repo_session_share": 0.2734271303424476,
+ "sessions_per_repo_median": 3.0
+}

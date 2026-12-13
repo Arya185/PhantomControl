@@ -1,0 +1,6 @@
+model_label,has_prefix
+claude-opus-4.6,0.806
+claude-sonnet-4.5,0.018
+claude-sonnet-4.6,0.909
+gpt-5.3-codex,0.998
+gpt-5.4,1.0

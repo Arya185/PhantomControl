@@ -1,0 +1,151 @@
+figure,item,value,source
+1,pilot F4 A,0.6274,pilot/evaluation_results.csv
+1,pilot F4 B,0.3765,pilot/evaluation_results.csv
+1,main F4 A,0.326,main/evaluation_results.csv
+1,main F4 B,0.2398,main/evaluation_results.csv
+1,"Pilot, 5 classes estimate",0.2509,pilot/bootstrap_results.csv P1
+1,"Pilot, 5 classes ci_low",0.1045,pilot/bootstrap_results.csv P1
+1,"Pilot, 5 classes ci_high",0.3045,pilot/bootstrap_results.csv P1
+1,"Main, 14 classes estimate",0.0862,main/inferential_results.csv C1
+1,"Main, 14 classes ci_low",0.0521,main/inferential_results.csv C1
+1,"Main, 14 classes ci_high",0.1093,main/inferential_results.csv C1
+1,"Main, pilot's 5 classes estimate",0.1026,main/inferential_results.csv S8
+1,"Main, pilot's 5 classes ci_low",0.0509,main/inferential_results.csv S8
+1,"Main, pilot's 5 classes ci_high",0.1426,main/inferential_results.csv S8
+2,C1 estimate,0.0862,main/inferential_results.csv C1
+2,C1 ci_low,0.0521,main/inferential_results.csv C1
+2,C1 ci_high,0.1093,main/inferential_results.csv C1
+2,S2 estimate,0.0849,main/inferential_results.csv S2
+2,S2 ci_low,0.0457,main/inferential_results.csv S2
+2,S2 ci_high,0.1134,main/inferential_results.csv S2
+2,S8 estimate,0.1026,main/inferential_results.csv S8
+2,S8 ci_low,0.0509,main/inferential_results.csv S8
+2,S8 ci_high,0.1426,main/inferential_results.csv S8
+2,S9 estimate,0.097,main/inferential_results.csv S9
+2,S9 ci_low,0.0565,main/inferential_results.csv S9
+2,S9 ci_high,0.1266,main/inferential_results.csv S9
+2,S10 estimate,0.0838,main/inferential_results.csv S10
+2,S10 ci_low,0.048,main/inferential_results.csv S10
+2,S10 ci_high,0.1074,main/inferential_results.csv S10
+2,S1 estimate,0.015,main/inferential_results.csv S1
+2,S1 ci_low,0.0043,main/inferential_results.csv S1
+2,S1 ci_high,0.0252,main/inferential_results.csv S1
+2,S3 estimate,0.0331,main/inferential_results.csv S3
+2,S3 ci_low,0.0195,main/inferential_results.csv S3
+2,S3 ci_high,0.0454,main/inferential_results.csv S3
+2,pilot design effect (annotation),0.2509,pilot/bootstrap_results.csv P1
+3,main held-out F0_majority estimate,0.038,main/inferential_results.csv D_B_repo_F0_majority
+3,main held-out F0_majority ci_low,0.0334,main/inferential_results.csv D_B_repo_F0_majority
+3,main held-out F0_majority ci_high,0.0425,main/inferential_results.csv D_B_repo_F0_majority
+3,main random F0_majority estimate,0.038,main/inferential_results.csv D_A_random_F0_majority
+3,main random F0_majority ci_low,0.0334,main/inferential_results.csv D_A_random_F0_majority
+3,main random F0_majority ci_high,0.0425,main/inferential_results.csv D_A_random_F0_majority
+3,pilot held-out F0_majority estimate,0.1238,pilot/bootstrap_results.csv P2 F0_majority (B_repo)
+3,pilot held-out F0_majority ci_low,0.0972,pilot/bootstrap_results.csv P2 F0_majority (B_repo)
+3,pilot held-out F0_majority ci_high,0.1513,pilot/bootstrap_results.csv P2 F0_majority (B_repo)
+3,pilot random F0_majority estimate,0.1238,pilot/bootstrap_results.csv P2 F0_majority (A_random)
+3,pilot random F0_majority ci_low,0.0972,pilot/bootstrap_results.csv P2 F0_majority (A_random)
+3,pilot random F0_majority ci_high,0.1513,pilot/bootstrap_results.csv P2 F0_majority (A_random)
+3,main held-out F1_size estimate,0.0797,main/inferential_results.csv D_B_repo_F1_size
+3,main held-out F1_size ci_low,0.068,main/inferential_results.csv D_B_repo_F1_size
+3,main held-out F1_size ci_high,0.0915,main/inferential_results.csv D_B_repo_F1_size
+3,main random F1_size estimate,0.1093,main/inferential_results.csv D_A_random_F1_size
+3,main random F1_size ci_low,0.0887,main/inferential_results.csv D_A_random_F1_size
+3,main random F1_size ci_high,0.1273,main/inferential_results.csv D_A_random_F1_size
+3,pilot held-out F1_size estimate,0.1974,pilot/bootstrap_results.csv P2 F1_size (B_repo)
+3,pilot held-out F1_size ci_low,0.1555,pilot/bootstrap_results.csv P2 F1_size (B_repo)
+3,pilot held-out F1_size ci_high,0.2483,pilot/bootstrap_results.csv P2 F1_size (B_repo)
+3,pilot random F1_size estimate,0.3289,pilot/bootstrap_results.csv P2 F1_size (A_random)
+3,pilot random F1_size ci_low,0.2563,pilot/bootstrap_results.csv P2 F1_size (A_random)
+3,pilot random F1_size ci_high,0.3452,pilot/bootstrap_results.csv P2 F1_size (A_random)
+3,main held-out F2_date estimate,0.1904,main/inferential_results.csv D_B_repo_F2_date
+3,main held-out F2_date ci_low,0.1613,main/inferential_results.csv D_B_repo_F2_date
+3,main held-out F2_date ci_high,0.219,main/inferential_results.csv D_B_repo_F2_date
+3,main random F2_date estimate,0.2616,main/inferential_results.csv D_A_random_F2_date
+3,main random F2_date ci_low,0.2157,main/inferential_results.csv D_A_random_F2_date
+3,main random F2_date ci_high,0.2949,main/inferential_results.csv D_A_random_F2_date
+3,pilot held-out F2_date estimate,0.4943,pilot/bootstrap_results.csv P2 F2_date (B_repo)
+3,pilot held-out F2_date ci_low,0.3888,pilot/bootstrap_results.csv P2 F2_date (B_repo)
+3,pilot held-out F2_date ci_high,0.5469,pilot/bootstrap_results.csv P2 F2_date (B_repo)
+3,pilot random F2_date estimate,0.5891,pilot/bootstrap_results.csv P2 F2_date (A_random)
+3,pilot random F2_date ci_low,0.4952,pilot/bootstrap_results.csv P2 F2_date (A_random)
+3,pilot random F2_date ci_high,0.6143,pilot/bootstrap_results.csv P2 F2_date (A_random)
+3,main held-out F3_size_date estimate,0.2287,main/inferential_results.csv D_B_repo_F3_size_date
+3,main held-out F3_size_date ci_low,0.2052,main/inferential_results.csv D_B_repo_F3_size_date
+3,main held-out F3_size_date ci_high,0.2536,main/inferential_results.csv D_B_repo_F3_size_date
+3,main random F3_size_date estimate,0.3332,main/inferential_results.csv D_A_random_F3_size_date
+3,main random F3_size_date ci_low,0.2802,main/inferential_results.csv D_A_random_F3_size_date
+3,main random F3_size_date ci_high,0.3694,main/inferential_results.csv D_A_random_F3_size_date
+3,pilot held-out F3_size_date estimate,0.4785,pilot/bootstrap_results.csv P2 F3_size_date (B_repo)
+3,pilot held-out F3_size_date ci_low,0.4065,pilot/bootstrap_results.csv P2 F3_size_date (B_repo)
+3,pilot held-out F3_size_date ci_high,0.5147,pilot/bootstrap_results.csv P2 F3_size_date (B_repo)
+3,pilot random F3_size_date estimate,0.6209,pilot/bootstrap_results.csv P2 F3_size_date (A_random)
+3,pilot random F3_size_date ci_low,0.5416,pilot/bootstrap_results.csv P2 F3_size_date (A_random)
+3,pilot random F3_size_date ci_high,0.6424,pilot/bootstrap_results.csv P2 F3_size_date (A_random)
+3,main held-out F4_behaviour_k10 estimate,0.2398,main/inferential_results.csv D_B_repo_F4_behaviour_k10
+3,main held-out F4_behaviour_k10 ci_low,0.2067,main/inferential_results.csv D_B_repo_F4_behaviour_k10
+3,main held-out F4_behaviour_k10 ci_high,0.2723,main/inferential_results.csv D_B_repo_F4_behaviour_k10
+3,main random F4_behaviour_k10 estimate,0.326,main/inferential_results.csv D_A_random_F4_behaviour_k10
+3,main random F4_behaviour_k10 ci_low,0.2829,main/inferential_results.csv D_A_random_F4_behaviour_k10
+3,main random F4_behaviour_k10 ci_high,0.3574,main/inferential_results.csv D_A_random_F4_behaviour_k10
+3,pilot held-out F4_behaviour_k10 estimate,0.3765,pilot/bootstrap_results.csv P2 F4_behaviour_k10 (B_repo)
+3,pilot held-out F4_behaviour_k10 ci_low,0.2843,pilot/bootstrap_results.csv P2 F4_behaviour_k10 (B_repo)
+3,pilot held-out F4_behaviour_k10 ci_high,0.5019,pilot/bootstrap_results.csv P2 F4_behaviour_k10 (B_repo)
+3,pilot random F4_behaviour_k10 estimate,0.6274,pilot/bootstrap_results.csv P2 F4_behaviour_k10 (A_random)
+3,pilot random F4_behaviour_k10 ci_low,0.5531,pilot/bootstrap_results.csv P2 F4_behaviour_k10 (A_random)
+3,pilot random F4_behaviour_k10 ci_high,0.6588,pilot/bootstrap_results.csv P2 F4_behaviour_k10 (A_random)
+4,missing rate decile 1,1.0,main/label_missing_by_decile.csv
+4,missing rate decile 2,0.9733,main/label_missing_by_decile.csv
+4,missing rate decile 3,0.5534,main/label_missing_by_decile.csv
+4,missing rate decile 4,0.0003,main/label_missing_by_decile.csv
+4,missing rate decile 5,0.0005,main/label_missing_by_decile.csv
+4,missing rate decile 6,0.0008,main/label_missing_by_decile.csv
+4,missing rate decile 7,0.0003,main/label_missing_by_decile.csv
+4,missing rate decile 8,0.0003,main/label_missing_by_decile.csv
+4,missing rate decile 9,0.0,main/label_missing_by_decile.csv
+4,missing rate decile 10,0.0,main/label_missing_by_decile.csv
+4,All eligible consistent,0.6084,main/label_quality_by_class.csv k=30
+4,All eligible unnamed,0.3487,main/label_quality_by_class.csv k=30
+4,All eligible conflicting,0.0429,main/label_quality_by_class.csv k=30
+4,claude-sonnet-4.6 consistent,0.6625,main/label_quality_by_class.csv k=30
+4,claude-sonnet-4.6 unnamed,0.2875,main/label_quality_by_class.csv k=30
+4,claude-sonnet-4.6 conflicting,0.05,main/label_quality_by_class.csv k=30
+4,claude-sonnet-4.5 consistent,0.9492,main/label_quality_by_class.csv k=30
+4,claude-sonnet-4.5 unnamed,0.0266,main/label_quality_by_class.csv k=30
+4,claude-sonnet-4.5 conflicting,0.0242,main/label_quality_by_class.csv k=30
+4,gpt-5.3-codex consistent,0.3293,main/label_quality_by_class.csv k=30
+4,gpt-5.3-codex unnamed,0.666,main/label_quality_by_class.csv k=30
+4,gpt-5.3-codex conflicting,0.0047,main/label_quality_by_class.csv k=30
+4,claude-opus-4.6 consistent,0.744,main/label_quality_by_class.csv k=30
+4,claude-opus-4.6 unnamed,0.072,main/label_quality_by_class.csv k=30
+4,claude-opus-4.6 conflicting,0.1839,main/label_quality_by_class.csv k=30
+4,gpt-5.4 consistent,0.4218,main/label_quality_by_class.csv k=30
+4,gpt-5.4 unnamed,0.5495,main/label_quality_by_class.csv k=30
+4,gpt-5.4 conflicting,0.0287,main/label_quality_by_class.csv k=30
+4,claude-opus-4.5 consistent,0.8378,main/label_quality_by_class.csv k=30
+4,claude-opus-4.5 unnamed,0.1323,main/label_quality_by_class.csv k=30
+4,claude-opus-4.5 conflicting,0.0299,main/label_quality_by_class.csv k=30
+4,claude-opus-4.8 consistent,0.0,main/label_quality_by_class.csv k=30
+4,claude-opus-4.8 unnamed,1.0,main/label_quality_by_class.csv k=30
+4,claude-opus-4.8 conflicting,0.0,main/label_quality_by_class.csv k=30
+4,claude-opus-4.7 consistent,0.5235,main/label_quality_by_class.csv k=30
+4,claude-opus-4.7 unnamed,0.4591,main/label_quality_by_class.csv k=30
+4,claude-opus-4.7 conflicting,0.0174,main/label_quality_by_class.csv k=30
+4,claude-sonnet-5 consistent,0.0,main/label_quality_by_class.csv k=30
+4,claude-sonnet-5 unnamed,1.0,main/label_quality_by_class.csv k=30
+4,claude-sonnet-5 conflicting,0.0,main/label_quality_by_class.csv k=30
+4,claude-opus-5 consistent,0.0128,main/label_quality_by_class.csv k=30
+4,claude-opus-5 unnamed,0.9872,main/label_quality_by_class.csv k=30
+4,claude-opus-5 conflicting,0.0,main/label_quality_by_class.csv k=30
+4,gpt-5.6-sol consistent,0.0,main/label_quality_by_class.csv k=30
+4,gpt-5.6-sol unnamed,1.0,main/label_quality_by_class.csv k=30
+4,gpt-5.6-sol conflicting,0.0,main/label_quality_by_class.csv k=30
+4,gpt-5.5 consistent,0.3021,main/label_quality_by_class.csv k=30
+4,gpt-5.5 unnamed,0.6979,main/label_quality_by_class.csv k=30
+4,gpt-5.5 conflicting,0.0,main/label_quality_by_class.csv k=30
+4,gpt-5.6-terra consistent,0.0,main/label_quality_by_class.csv k=30
+4,gpt-5.6-terra unnamed,1.0,main/label_quality_by_class.csv k=30
+4,gpt-5.6-terra conflicting,0.0,main/label_quality_by_class.csv k=30
+4,gpt-5.2-codex consistent,0.4851,main/label_quality_by_class.csv k=30
+4,gpt-5.2-codex unnamed,0.3955,main/label_quality_by_class.csv k=30
+4,gpt-5.2-codex conflicting,0.1194,main/label_quality_by_class.csv k=30

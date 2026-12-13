@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<rect width="800" height="470" fill="white"/>
+<text x="20.0" y="22.0" font-size="14" text-anchor="start" fill="#222222" font-weight="bold">a  Label missing by date decile (full table)</text>
+<rect x="32.0" y="65.0" width="26.0" height="170.0" fill="#0072B2"/>
+<text x="45.0" y="60.0" font-size="11" text-anchor="middle" fill="#222222">100</text>
+<text x="45.0" y="251.0" font-size="11" text-anchor="middle" fill="#555">1</text>
+<rect x="65.0" y="69.5" width="26.0" height="165.5" fill="#0072B2"/>
+<text x="78.0" y="64.5" font-size="11" text-anchor="middle" fill="#222222">97</text>
+<text x="78.0" y="251.0" font-size="11" text-anchor="middle" fill="#555">2</text>
+<rect x="98.0" y="140.9" width="26.0" height="94.1" fill="#0072B2"/>
+<text x="111.0" y="135.9" font-size="11" text-anchor="middle" fill="#222222">55</text>
+<text x="111.0" y="251.0" font-size="11" text-anchor="middle" fill="#555">3</text>
+<rect x="131.0" y="234.9" width="26.0" height="0.1" fill="#0072B2"/>
+<text x="144.0" y="229.9" font-size="11" text-anchor="middle" fill="#222222">0</text>
+<text x="144.0" y="251.0" font-size="11" text-anchor="middle" fill="#555">4</text>
+<rect x="164.0" y="234.9" width="26.0" height="0.1" fill="#0072B2"/>
+<text x="177.0" y="229.9" font-size="11" text-anchor="middle" fill="#222222">0</text>
+<text x="177.0" y="251.0" font-size="11" text-anchor="middle" fill="#555">5</text>
+<rect x="197.0" y="234.9" width="26.0" height="0.1" fill="#0072B2"/>
+<text x="210.0" y="229.9" font-size="11" text-anchor="middle" fill="#222222">0</text>
+<text x="210.0" y="251.0" font-size="11" text-anchor="middle" fill="#555">6</text>
+<rect x="230.0" y="234.9" width="26.0" height="0.1" fill="#0072B2"/>
+<text x="243.0" y="229.9" font-size="11" text-anchor="middle" fill="#222222">0</text>
+<text x="243.0" y="251.0" font-size="11" text-anchor="middle" fill="#555">7</text>
+<rect x="263.0" y="234.9" width="26.0" height="0.1" fill="#0072B2"/>
+<text x="276.0" y="229.9" font-size="11" text-anchor="middle" fill="#222222">0</text>
+<text x="276.0" y="251.0" font-size="11" text-anchor="middle" fill="#555">8</text>
+<rect x="296.0" y="235.0" width="26.0" height="0.0" fill="#0072B2"/>
+<text x="309.0" y="230.0" font-size="11" text-anchor="middle" fill="#222222">0</text>
+<text x="309.0" y="251.0" font-size="11" text-anchor="middle" fill="#555">9</text>
+<rect x="329.0" y="235.0" width="26.0" height="0.0" fill="#0072B2"/>
+<text x="342.0" y="230.0" font-size="11" text-anchor="middle" fill="#222222">0</text>
+<text x="342.0" y="251.0" font-size="11" text-anchor="middle" fill="#555">10</text>
+<text x="14.0" y="44.0" font-size="11" text-anchor="start" fill="#555">% of sessions with no recorded model</text>
+<line x1="26.0" y1="235.0" x2="366.0" y2="235.0" stroke="#888" stroke-width="1"/>
+<text x="196.0" y="271.0" font-size="12" text-anchor="middle" fill="#555">creation-date decile (1 = earliest)</text>
+<text x="20.0" y="285.0" font-size="12" text-anchor="start" fill="#444">Whole table: 25.3% missing; trigger review-request: 100%.</text>
+<text x="20.0" y="304.0" font-size="12" text-anchor="start" fill="#444">One scaffold value recorded; 24.3% of eligible sessions bare.</text>
+<text x="420.0" y="22.0" font-size="14" text-anchor="start" fill="#222222" font-weight="bold">b  Recorded label vs in-log model string (k = 30)</text>
+<text x="548.0" y="52.0" font-size="11" text-anchor="end" fill="#222222">All eligible (22,540)</text>
+<rect x="556.0" y="38.0" width="133.8" height="18.0" fill="#0072B2"/>
+<text x="622.9" y="51.0" font-size="10.5" text-anchor="middle" fill="white">61</text>
+<rect x="689.8" y="38.0" width="76.7" height="18.0" fill="#BBBBBB"/>
+<text x="728.2" y="51.0" font-size="10.5" text-anchor="middle" fill="#222">35</text>
+<rect x="766.6" y="38.0" width="9.4" height="18.0" fill="#D55E00"/>
+<text x="548.0" y="76.0" font-size="11" text-anchor="end" fill="#222222">claude-sonnet-4.6 (8,066)</text>
+<rect x="556.0" y="62.0" width="145.8" height="18.0" fill="#0072B2"/>
+<text x="628.9" y="75.0" font-size="10.5" text-anchor="middle" fill="white">66</text>
+<rect x="701.8" y="62.0" width="63.2" height="18.0" fill="#BBBBBB"/>
+<text x="733.4" y="75.0" font-size="10.5" text-anchor="middle" fill="#222">29</text>
+<rect x="765.0" y="62.0" width="11.0" height="18.0" fill="#D55E00"/>
+<text x="548.0" y="100.0" font-size="11" text-anchor="end" fill="#222222">claude-sonnet-4.5 (4,551)</text>
+<rect x="556.0" y="86.0" width="208.8" height="18.0" fill="#0072B2"/>
+<text x="660.4" y="99.0" font-size="10.5" text-anchor="middle" fill="white">95</text>
+<rect x="764.8" y="86.0" width="5.9" height="18.0" fill="#BBBBBB"/>
+<rect x="770.7" y="86.0" width="5.3" height="18.0" fill="#D55E00"/>
+<text x="548.0" y="124.0" font-size="11" text-anchor="end" fill="#222222">gpt-5.3-codex (3,195)</text>
+<rect x="556.0" y="110.0" width="72.4" height="18.0" fill="#0072B2"/>
+<text x="592.2" y="123.0" font-size="10.5" text-anchor="middle" fill="white">33</text>
+<rect x="628.4" y="110.0" width="146.5" height="18.0" fill="#BBBBBB"/>
+<text x="701.7" y="123.0" font-size="10.5" text-anchor="middle" fill="#222">67</text>
+<rect x="775.0" y="110.0" width="1.0" height="18.0" fill="#D55E00"/>
+<text x="548.0" y="148.0" font-size="11" text-anchor="end" fill="#222222">claude-opus-4.6 (1,805)</text>
+<rect x="556.0" y="134.0" width="163.7" height="18.0" fill="#0072B2"/>
+<text x="637.8" y="147.0" font-size="10.5" text-anchor="middle" fill="white">74</text>
+<rect x="719.7" y="134.0" width="15.8" height="18.0" fill="#BBBBBB"/>
+<rect x="735.5" y="134.0" width="40.5" height="18.0" fill="#D55E00"/>
+<text x="755.7" y="147.0" font-size="10.5" text-anchor="middle" fill="white">18</text>
+<text x="548.0" y="172.0" font-size="11" text-anchor="end" fill="#222222">gpt-5.4 (1,567)</text>
+<rect x="556.0" y="158.0" width="92.8" height="18.0" fill="#0072B2"/>
+<text x="602.4" y="171.0" font-size="10.5" text-anchor="middle" fill="white">42</text>
+<rect x="648.8" y="158.0" width="120.9" height="18.0" fill="#BBBBBB"/>
+<text x="709.2" y="171.0" font-size="10.5" text-anchor="middle" fill="#222">55</text>
+<rect x="769.7" y="158.0" width="6.3" height="18.0" fill="#D55E00"/>
+<text x="548.0" y="196.0" font-size="11" text-anchor="end" fill="#222222">claude-opus-4.5 (635)</text>
+<rect x="556.0" y="182.0" width="184.3" height="18.0" fill="#0072B2"/>
+<text x="648.2" y="195.0" font-size="10.5" text-anchor="middle" fill="white">84</text>
+<rect x="740.3" y="182.0" width="29.1" height="18.0" fill="#BBBBBB"/>
+<text x="754.9" y="195.0" font-size="10.5" text-anchor="middle" fill="#222">13</text>
+<rect x="769.4" y="182.0" width="6.6" height="18.0" fill="#D55E00"/>
+<text x="548.0" y="220.0" font-size="11" text-anchor="end" fill="#222222">claude-opus-4.8 (627)</text>
+<rect x="556.0" y="206.0" width="0.0" height="18.0" fill="#0072B2"/>
+<rect x="556.0" y="206.0" width="220.0" height="18.0" fill="#BBBBBB"/>
+<text x="666.0" y="219.0" font-size="10.5" text-anchor="middle" fill="#222">100</text>
+<rect x="776.0" y="206.0" width="0.0" height="18.0" fill="#D55E00"/>
+<text x="548.0" y="244.0" font-size="11" text-anchor="end" fill="#222222">claude-opus-4.7 (575)</text>
+<rect x="556.0" y="230.0" width="115.2" height="18.0" fill="#0072B2"/>
+<text x="613.6" y="243.0" font-size="10.5" text-anchor="middle" fill="white">52</text>
+<rect x="671.2" y="230.0" width="101.0" height="18.0" fill="#BBBBBB"/>
+<text x="721.7" y="243.0" font-size="10.5" text-anchor="middle" fill="#222">46</text>
+<rect x="772.2" y="230.0" width="3.8" height="18.0" fill="#D55E00"/>
+<text x="548.0" y="268.0" font-size="11" text-anchor="end" fill="#222222">claude-sonnet-5 (246)</text>
+<rect x="556.0" y="254.0" width="0.0" height="18.0" fill="#0072B2"/>
+<rect x="556.0" y="254.0" width="220.0" height="18.0" fill="#BBBBBB"/>
+<text x="666.0" y="267.0" font-size="10.5" text-anchor="middle" fill="#222">100</text>
+<rect x="776.0" y="254.0" width="0.0" height="18.0" fill="#D55E00"/>
+<text x="548.0" y="292.0" font-size="11" text-anchor="end" fill="#222222">claude-opus-5 (235)</text>
+<rect x="556.0" y="278.0" width="2.8" height="18.0" fill="#0072B2"/>
+<rect x="558.8" y="278.0" width="217.2" height="18.0" fill="#BBBBBB"/>
+<text x="667.4" y="291.0" font-size="10.5" text-anchor="middle" fill="#222">99</text>
+<rect x="776.0" y="278.0" width="0.0" height="18.0" fill="#D55E00"/>
+<text x="548.0" y="316.0" font-size="11" text-anchor="end" fill="#222222">gpt-5.6-sol (222)</text>
+<rect x="556.0" y="302.0" width="0.0" height="18.0" fill="#0072B2"/>
+<rect x="556.0" y="302.0" width="220.0" height="18.0" fill="#BBBBBB"/>
+<text x="666.0" y="315.0" font-size="10.5" text-anchor="middle" fill="#222">100</text>
+<rect x="776.0" y="302.0" width="0.0" height="18.0" fill="#D55E00"/>
+<text x="548.0" y="340.0" font-size="11" text-anchor="end" fill="#222222">gpt-5.5 (192)</text>
+<rect x="556.0" y="326.0" width="66.5" height="18.0" fill="#0072B2"/>
+<text x="589.2" y="339.0" font-size="10.5" text-anchor="middle" fill="white">30</text>
+<rect x="622.5" y="326.0" width="153.5" height="18.0" fill="#BBBBBB"/>
+<text x="699.2" y="339.0" font-size="10.5" text-anchor="middle" fill="#222">70</text>
+<rect x="776.0" y="326.0" width="0.0" height="18.0" fill="#D55E00"/>
+<text x="548.0" y="364.0" font-size="11" text-anchor="end" fill="#222222">gpt-5.6-terra (172)</text>
+<rect x="556.0" y="350.0" width="0.0" height="18.0" fill="#0072B2"/>
+<rect x="556.0" y="350.0" width="220.0" height="18.0" fill="#BBBBBB"/>
+<text x="666.0" y="363.0" font-size="10.5" text-anchor="middle" fill="#222">100</text>
+<rect x="776.0" y="350.0" width="0.0" height="18.0" fill="#D55E00"/>
+<text x="548.0" y="388.0" font-size="11" text-anchor="end" fill="#222222">gpt-5.2-codex (134)</text>
+<rect x="556.0" y="374.0" width="106.7" height="18.0" fill="#0072B2"/>
+<text x="609.4" y="387.0" font-size="10.5" text-anchor="middle" fill="white">49</text>
+<rect x="662.7" y="374.0" width="87.0" height="18.0" fill="#BBBBBB"/>
+<text x="706.2" y="387.0" font-size="10.5" text-anchor="middle" fill="#222">40</text>
+<rect x="749.7" y="374.0" width="26.3" height="18.0" fill="#D55E00"/>
+<text x="762.9" y="387.0" font-size="10.5" text-anchor="middle" fill="white">12</text>
+<rect x="556.0" y="440.0" width="12.0" height="12.0" fill="#0072B2"/>
+<text x="572.0" y="451.0" font-size="11" text-anchor="start" fill="#222222">consistent</text>
+<rect x="636.0" y="440.0" width="12.0" height="12.0" fill="#BBBBBB"/>
+<text x="652.0" y="451.0" font-size="11" text-anchor="start" fill="#222222">unnamed</text>
+<rect x="716.0" y="440.0" width="12.0" height="12.0" fill="#D55E00"/>
+<text x="732.0" y="451.0" font-size="11" text-anchor="start" fill="#222222">conflicting</text>
+</svg>

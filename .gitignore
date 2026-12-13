@@ -1,0 +1,26 @@
+# environments, secrets, caches
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+# data and derived intermediates must never be committed
+data/
+raw/
+scratch/
+*.parquet
+*.jsonl
+*.pkl
+*.joblib
+*.pt
+*.ckpt
+.salt
+*.salt
+# manuscript and submission-form material is not part of this repository
+manuscript*
+research_card*
+submission_form*

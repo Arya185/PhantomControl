@@ -1,0 +1,514 @@
+{
+ "rows": 635886,
+ "missing_rate": 0.25288652368506304,
+ "date_decile_edges_days": [
+  142.7170542303241,
+  199.02153123842592,
+  220.6006577488426,
+  265.27490416666666,
+  295.35670468750004,
+  323.89780589120375,
+  350.1051614236111,
+  381.6517122685185,
+  437.4630856770833
+ ],
+ "label_dist": {
+  "claude-sonnet-4.6": 164929,
+  "MISSING": 160807,
+  "claude-sonnet-4.5": 110729,
+  "gpt-5.3-codex": 60264,
+  "claude-opus-4.6": 38679,
+  "gpt-5.4": 27163,
+  "claude-opus-4.5": 21360,
+  "claude-opus-4.7": 6662,
+  "claude-opus-4.8": 5789,
+  "gpt-5.6-sol": 5788,
+  "gpt-5.5": 5334,
+  "claude-sonnet-5": 5038,
+  "gpt-5.6-terra": 3960,
+  "claude-opus-5": 3882,
+  "auto": 3485,
+  "gpt-5.6-luna": 3137,
+  "gpt-5.2-codex": 2099,
+  "gpt-5.1-codex-max": 1778,
+  "gpt-6-astra": 987,
+  "claude-haiku-4.5": 691,
+  "mai-code-1.1-flash": 594,
+  "gpt-5.4-mini": 553,
+  "claude-fable-5": 553,
+  "kimi-k3": 234,
+  "gpt-6-luna": 192,
+  "gemini-3.1-pro-preview": 183,
+  "mai-code-1-flash-picker": 177,
+  "claude-opus-5.5": 133,
+  "gemini-3.5-flash": 131,
+  "kimi-k2.7-code": 127,
+  "gpt-6-sol": 106,
+  "grok-4.5": 105,
+  "gemini-3.6-flash": 97,
+  "gemini-3.7-flash": 47,
+  "": 20,
+  "oswe-magpie": 16,
+  "claude-sonnet-4": 15,
+  "gpt-5-mini": 15,
+  "candidate": 6,
+  "grok-4.6": 6,
+  "gemini-3.8-flash": 5,
+  "gpt-4.1": 4,
+  "mai-code-1-flash-secondary-picker": 2,
+  "gemini-3-pro-preview": 2,
+  "claude-sonnet-5.5": 1,
+  "gpt-5.2": 1
+ },
+ "label_dist_labelled": {
+  "claude-sonnet-4.6": 164929,
+  "claude-sonnet-4.5": 110729,
+  "gpt-5.3-codex": 60264,
+  "claude-opus-4.6": 38679,
+  "gpt-5.4": 27163,
+  "claude-opus-4.5": 21360,
+  "claude-opus-4.7": 6662,
+  "claude-opus-4.8": 5789,
+  "gpt-5.6-sol": 5788,
+  "gpt-5.5": 5334,
+  "claude-sonnet-5": 5038,
+  "gpt-5.6-terra": 3960,
+  "claude-opus-5": 3882,
+  "auto": 3485,
+  "gpt-5.6-luna": 3137,
+  "gpt-5.2-codex": 2099,
+  "gpt-5.1-codex-max": 1778,
+  "gpt-6-astra": 987,
+  "claude-haiku-4.5": 691,
+  "mai-code-1.1-flash": 594,
+  "gpt-5.4-mini": 553,
+  "claude-fable-5": 553,
+  "kimi-k3": 234,
+  "gpt-6-luna": 192,
+  "gemini-3.1-pro-preview": 183,
+  "mai-code-1-flash-picker": 177,
+  "claude-opus-5.5": 133,
+  "gemini-3.5-flash": 131,
+  "kimi-k2.7-code": 127,
+  "gpt-6-sol": 106,
+  "grok-4.5": 105,
+  "gemini-3.6-flash": 97,
+  "gemini-3.7-flash": 47,
+  "": 20,
+  "oswe-magpie": 16,
+  "claude-sonnet-4": 15,
+  "gpt-5-mini": 15,
+  "candidate": 6,
+  "grok-4.6": 6,
+  "gemini-3.8-flash": 5,
+  "gpt-4.1": 4,
+  "mai-code-1-flash-secondary-picker": 2,
+  "gemini-3-pro-preview": 2,
+  "claude-sonnet-5.5": 1,
+  "gpt-5.2": 1
+ },
+ "event_dist": {
+  "pull_request_comment": 142181,
+  "issues_agent_assignment": 96047,
+  "pull_request_review": 62792,
+  "api_call_received": 47906,
+  "pull_request_comment_non_copilot_pull_request": 45346,
+  "review-request": 35727,
+  "repo_agents": 32694,
+  "agents_panel": 27566,
+  "pull_request_review_non_copilot_pull_request": 18859,
+  "issue_assignment": 18254,
+  "agent_task_post_session_steering": 17949,
+  "fix_failed_workflow": 12033,
+  "copilot-chat-spec-task": 11924,
+  "code_review_fix_with_copilot": 9829,
+  "agents_page": 9078,
+  "ios_mobile_repo_profile": 6284,
+  "immersive_page": 5068,
+  "android_mobile_repo_profile": 3925,
+  "visual_studio_code_remote_agent_tool_invoked": 3548,
+  "ios_mobile_mission_control": 3333,
+  "unknown_graphql_event": 3259,
+  "new_agent_task_button_repo_overview": 3089,
+  "android_mobile_mission_control": 2540,
+  "chat": 1602,
+  "copilot-chat-research": 1578,
+  "repo_agents_sidebar": 1444,
+  "gh_cli": 1180,
+  "agent_tasks_public_api": 1159,
+  "activity_panel": 1091,
+  "new_agent_task_button_repo_pulls": 931,
+  "dashboard": 915,
+  "mcp_tool": 815,
+  "new_agent_task_button_codeview": 812,
+  "code_quality_ai_findings": 787,
+  "NA": 604,
+  "alert_agent_assignment": 513,
+  "code_scanning_ai_findings": 460,
+  "linear_webhook": 336,
+  "code_scanning_autofix": 312,
+  "new_repository_prompt": 268,
+  "new_agent_task_button_codeview_line_selection": 241,
+  "cli_delegate_command": 204,
+  "new_agent_task_button_codenav": 189,
+  "slack": 176,
+  "jetbrains": 175,
+  "copilot-autodev": 145,
+  "code_review_fix_batch_with_copilot": 118,
+  "scheduled-workflow": 72,
+  "azure_boards": 62,
+  "raycast": 58,
+  "agent_merge": 50,
+  "copilot-dreams.skills-forge": 47,
+  "coverage_agent": 42,
+  "teams": 41,
+  "fix-failed-workflow": 34,
+  "copilot-autocode": 34,
+  "visual_studio": 32,
+  "code_scanning_alerts_assignment": 23,
+  "workflow_run_failure": 19,
+  "jira_issue": 19,
+  "sentry": 14,
+  "propose_work": 13,
+  "new_agent_task_button_global_pulls": 12,
+  "code_quality_autofix": 6,
+  "prompt": 4,
+  "manual": 4,
+  "coding_agent_jira": 3,
+  "github_app_mobile": 3,
+  "interval_triggered": 3,
+  "repo_agents_page": 2,
+  "issues_agent_assignment_experiment": 2,
+  "agent_tasks_api": 1
+ },
+ "prefix_share_labelled": 0.7099345582524169,
+ "date_decile_dist": {
+  "0": 63589,
+  "1": 63589,
+  "2": 63588,
+  "3": 63589,
+  "4": 63588,
+  "5": 63589,
+  "6": 63588,
+  "7": 63589,
+  "8": 63588,
+  "9": 63589
+ },
+ "date_decile_dist_labelled": {
+  "1": 1697,
+  "2": 28398,
+  "3": 63569,
+  "4": 63557,
+  "5": 63541,
+  "6": 63569,
+  "7": 63571,
+  "8": 63588,
+  "9": 63589
+ },
+ "missing_by_decile": {
+  "0": 1.0,
+  "1": 0.9733,
+  "2": 0.5534,
+  "3": 0.0003,
+  "4": 0.0005,
+  "5": 0.0008,
+  "6": 0.0003,
+  "7": 0.0003,
+  "8": 0.0,
+  "9": 0.0
+ },
+ "missing_by_event": {
+  "NA": {
+   "mean": 1.0,
+   "size": 604
+  },
+  "activity_panel": {
+   "mean": 0.2484,
+   "size": 1091
+  },
+  "agent_merge": {
+   "mean": 0.0,
+   "size": 50
+  },
+  "agent_task_post_session_steering": {
+   "mean": 0.0,
+   "size": 17949
+  },
+  "agent_tasks_api": {
+   "mean": 0.0,
+   "size": 1
+  },
+  "agent_tasks_public_api": {
+   "mean": 0.0,
+   "size": 1159
+  },
+  "agents_page": {
+   "mean": 0.4629,
+   "size": 9078
+  },
+  "agents_panel": {
+   "mean": 0.3031,
+   "size": 27566
+  },
+  "alert_agent_assignment": {
+   "mean": 0.0,
+   "size": 513
+  },
+  "android_mobile_mission_control": {
+   "mean": 0.0685,
+   "size": 2540
+  },
+  "android_mobile_repo_profile": {
+   "mean": 0.0662,
+   "size": 3925
+  },
+  "api_call_received": {
+   "mean": 0.0208,
+   "size": 47906
+  },
+  "azure_boards": {
+   "mean": 0.0,
+   "size": 62
+  },
+  "chat": {
+   "mean": 0.9675,
+   "size": 1602
+  },
+  "cli_delegate_command": {
+   "mean": 0.0049,
+   "size": 204
+  },
+  "code_quality_ai_findings": {
+   "mean": 0.0381,
+   "size": 787
+  },
+  "code_quality_autofix": {
+   "mean": 0.0,
+   "size": 6
+  },
+  "code_review_fix_batch_with_copilot": {
+   "mean": 0.0,
+   "size": 118
+  },
+  "code_review_fix_with_copilot": {
+   "mean": 0.0,
+   "size": 9829
+  },
+  "code_scanning_ai_findings": {
+   "mean": 0.0,
+   "size": 460
+  },
+  "code_scanning_alerts_assignment": {
+   "mean": 0.2174,
+   "size": 23
+  },
+  "code_scanning_autofix": {
+   "mean": 0.0,
+   "size": 312
+  },
+  "coding_agent_jira": {
+   "mean": 1.0,
+   "size": 3
+  },
+  "copilot-autocode": {
+   "mean": 0.0,
+   "size": 34
+  },
+  "copilot-autodev": {
+   "mean": 0.0,
+   "size": 145
+  },
+  "copilot-chat-research": {
+   "mean": 0.0,
+   "size": 1578
+  },
+  "copilot-chat-spec-task": {
+   "mean": 0.0582,
+   "size": 11924
+  },
+  "copilot-dreams.skills-forge": {
+   "mean": 0.0,
+   "size": 47
+  },
+  "coverage_agent": {
+   "mean": 0.0,
+   "size": 42
+  },
+  "dashboard": {
+   "mean": 0.2459,
+   "size": 915
+  },
+  "fix-failed-workflow": {
+   "mean": 0.0,
+   "size": 34
+  },
+  "fix_failed_workflow": {
+   "mean": 0.0,
+   "size": 12033
+  },
+  "gh_cli": {
+   "mean": 0.0161,
+   "size": 1180
+  },
+  "github_app_mobile": {
+   "mean": 0.0,
+   "size": 3
+  },
+  "immersive_page": {
+   "mean": 0.0614,
+   "size": 5068
+  },
+  "interval_triggered": {
+   "mean": 0.0,
+   "size": 3
+  },
+  "ios_mobile_mission_control": {
+   "mean": 0.045,
+   "size": 3333
+  },
+  "ios_mobile_repo_profile": {
+   "mean": 0.0705,
+   "size": 6284
+  },
+  "issue_assignment": {
+   "mean": 1.0,
+   "size": 18254
+  },
+  "issues_agent_assignment": {
+   "mean": 0.1785,
+   "size": 96047
+  },
+  "issues_agent_assignment_experiment": {
+   "mean": 1.0,
+   "size": 2
+  },
+  "jetbrains": {
+   "mean": 0.2,
+   "size": 175
+  },
+  "jira_issue": {
+   "mean": 0.0,
+   "size": 19
+  },
+  "linear_webhook": {
+   "mean": 0.1429,
+   "size": 336
+  },
+  "manual": {
+   "mean": 1.0,
+   "size": 4
+  },
+  "mcp_tool": {
+   "mean": 0.4773,
+   "size": 815
+  },
+  "new_agent_task_button_codenav": {
+   "mean": 0.3333,
+   "size": 189
+  },
+  "new_agent_task_button_codeview": {
+   "mean": 0.2389,
+   "size": 812
+  },
+  "new_agent_task_button_codeview_line_selection": {
+   "mean": 0.2241,
+   "size": 241
+  },
+  "new_agent_task_button_global_pulls": {
+   "mean": 0.6667,
+   "size": 12
+  },
+  "new_agent_task_button_repo_overview": {
+   "mean": 0.1654,
+   "size": 3089
+  },
+  "new_agent_task_button_repo_pulls": {
+   "mean": 0.2836,
+   "size": 931
+  },
+  "new_repository_prompt": {
+   "mean": 0.2836,
+   "size": 268
+  },
+  "prompt": {
+   "mean": 0.0,
+   "size": 4
+  },
+  "propose_work": {
+   "mean": 0.0,
+   "size": 13
+  },
+  "pull_request_comment": {
+   "mean": 0.3179,
+   "size": 142181
+  },
+  "pull_request_comment_non_copilot_pull_request": {
+   "mean": 0.0304,
+   "size": 45346
+  },
+  "pull_request_review": {
+   "mean": 0.3243,
+   "size": 62792
+  },
+  "pull_request_review_non_copilot_pull_request": {
+   "mean": 0.0721,
+   "size": 18859
+  },
+  "raycast": {
+   "mean": 0.931,
+   "size": 58
+  },
+  "repo_agents": {
+   "mean": 0.0,
+   "size": 32694
+  },
+  "repo_agents_page": {
+   "mean": 0.0,
+   "size": 2
+  },
+  "repo_agents_sidebar": {
+   "mean": 0.0,
+   "size": 1444
+  },
+  "review-request": {
+   "mean": 1.0,
+   "size": 35727
+  },
+  "scheduled-workflow": {
+   "mean": 0.375,
+   "size": 72
+  },
+  "sentry": {
+   "mean": 0.0,
+   "size": 14
+  },
+  "slack": {
+   "mean": 0.2273,
+   "size": 176
+  },
+  "teams": {
+   "mean": 0.561,
+   "size": 41
+  },
+  "unknown_graphql_event": {
+   "mean": 0.0046,
+   "size": 3259
+  },
+  "visual_studio": {
+   "mean": 0.0,
+   "size": 32
+  },
+  "visual_studio_code_remote_agent_tool_invoked": {
+   "mean": 0.3582,
+   "size": 3548
+  },
+  "workflow_run_failure": {
+   "mean": 0.0,
+   "size": 19
+  }
+ },
+ "repo_top1_share": 0.03906989617635866,
+ "repo_top5_share": 0.06542367657095768,
+ "repo_eff_number": 450.8020091705622,
+ "n_repos": 40252
+}
